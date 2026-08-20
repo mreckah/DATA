@@ -1,0 +1,256 @@
+import { asset } from "./utils/asset";
+
+export const config = {
+    developer: {
+        name: "Oussama",
+        fullName: "Oussama NABBAR",
+        title: "Data and AI Engineer",
+        description: "Data and AI Engineer with hands-on experience building intelligent data platforms on Microsoft Fabric. Specialized in pipeline architecture, Medallion lakehouse design, LLM integration, and DataOps automation. Passionate about combining data engineering with artificial intelligence to deliver systems that are observable, explainable, and self-monitoring."
+    },
+    social: {
+        github: "mreckah",
+        email: "m.reckahwalt@gmail.com",
+        location: "Casablanca, Maroc"
+    },
+    about: {
+        title: "About Me",
+        description: "Data and AI Engineer with hands-on experience building intelligent data platforms on Microsoft Fabric. Specialized in pipeline architecture, Medallion lakehouse design, LLM integration, and DataOps automation. Passionate about combining data engineering with artificial intelligence to deliver systems that are observable, explainable, and self-monitoring.",
+        school: "ENSET Mohammedia",
+        specialization: "Big Data and Cloud Computing",
+        location: "Casablanca, Maroc",
+        stats: [
+            { value: "3", label: "Internships" },
+            { value: "50+", label: "Projects" },
+            { value: "18", label: "Certifications" }
+        ]
+    },
+    experiences: [
+        {
+            position: "Data and AI Engineering Intern",
+            company: "SBI Africa Group",
+            project: "Smart DataOps Copilot PFE",
+            period: "Feb 2026 - July 2026",
+            location: "Casablanca, On-site",
+            description: "Designed and implemented Smart DataOps Copilot, an AI-powered monitoring system for Microsoft Fabric data pipelines.",
+            responsibilities: [
+                "Medallion architecture Bronze/Silver/Gold on OneLake Lakehouse via Fabric REST API and PySpark",
+                "9 Power BI dashboards covering pipelines, notebooks, storage, capacity, datasets, workspace inventory, dataset freshness",
+                "AI Copilot: FastAPI + Groq LLaMA 3.3 70B + ChromaDB RAG + D3.js visualizations + runbook generation + 3-day failure forecasting",
+                "Alerting system: HTML emails + Teams notifications via Power Automate + Teams Bot integration"
+            ],
+            technologies: ["Microsoft Fabric", "PySpark", "FastAPI", "LLaMA 3.3", "ChromaDB", "Power BI", "D3.js", "Power Automate", "T-SQL"]
+        },
+        {
+            position: "Data Engineering Intern",
+            company: "Attijariwafa Bank",
+            project: "",
+            period: "Jul 2025 - Sep 2025",
+            location: "Casablanca, On-site",
+            description: "Built a complete data pipeline from NiFi to HDFS to Spark to PostgreSQL to Grafana to centralize sales data.",
+            responsibilities: [
+                "Built complete data pipeline NiFi to HDFS to Spark to PostgreSQL to Grafana to centralize sales data",
+                "Implemented Random Forest for profit prediction and Isolation Forest for anomaly detection",
+                "Delivered Grafana dashboards with KPIs: sales income, units sold, customer distribution by region, age, gender, time"
+            ],
+            technologies: ["Apache NiFi", "HDFS", "PySpark", "XGBoost", "Grafana", "Streamlit", "PostgreSQL", "Random Forest", "Isolation Forest"]
+        },
+        {
+            position: "Machine Learning Intern",
+            company: "Atlas Cloud Services",
+            project: "",
+            period: "Jul 2024 - Aug 2024",
+            location: "Ben Guerir, Hybrid",
+            description: "Designed an anomaly detection system for Fortigate network security logs.",
+            responsibilities: [
+                "Designed anomaly detection system for Fortigate network security logs",
+                "Classified DDoS attacks, brute force attempts, port scanning using Isolation Forest and K-Means",
+                "Gained hands-on experience with real-world network data and proactive incident response"
+            ],
+            technologies: ["Isolation Forest", "K-Means", "Python", "Network Security", "Cybersecurity", "ML"]
+        }
+    ],
+    projects: [
+        {
+            id: 1,
+            title: "Smart DataOps Copilot — Microsoft Fabric",
+            category: "Data Engineering / AI",
+            featured: true,
+            technologies: "Microsoft Fabric, Python, PySpark, T-SQL, FastAPI, Power BI, Groq API (LLaMA 3.3), ChromaDB, D3.js, Power Automate, Azure OpenAI",
+            image: asset("/images/smart-dataops-copilot.png"),
+            description: "Built an intelligent monitoring platform that transforms how DataOps teams understand pipeline failures. The system automatically detects issues, explains root causes using LLMs with RAG, and delivers AI-generated remediation steps through Teams and email — all within Microsoft Fabric.",
+            highlights: [
+                "9 interactive Power BI dashboards providing continuous visibility into pipeline health, capacity usage, storage evolution, and dataset freshness",
+                "Conversational DataOps Agent (FastAPI + LLaMA 3.3) that answers natural language questions, generates incident diagnoses, produces interactive D3.js charts, automated runbooks, failure forecasts, and PDF reports",
+                "Intelligent alerting system with AI-enriched notifications that surfaces root cause and suggested fixes automatically"
+            ],
+            link: ""
+        },
+        {
+            id: 2,
+            title: "Remedy — AI Healthcare Assistant",
+            category: "AI / Healthcare",
+            featured: false,
+            technologies: "ResNet50, Llama-3.3-70b, Whisper AI, ChromaDB, FastAPI, Python",
+            image: asset("/images/remedy.png"),
+            description: "Developed an AI-powered healthcare application that provides personalized skin health analysis through natural conversation. The system combines computer vision, language models, and voice interaction to deliver accessible medical insights and automated report generation.",
+            link: ""
+        },
+        {
+            id: 3,
+            title: "Amazon Delivery Data Pipeline",
+            category: "Data Engineering / ML",
+            featured: false,
+            technologies: "HDFS, Spark, PostgreSQL, Grafana, Logistics, ML",
+            image: asset("/images/delivery-project.gif"),
+            description: "Developed a distributed data pipeline processing millions of delivery records. Implemented a predictive model for delivery time estimation and built comprehensive dashboards for performance analysis across agents and traffic patterns.",
+            link: ""
+        },
+        {
+            id: 4,
+            title: "Souk Platform",
+            category: "Hackathon — 3rd Place",
+            featured: false,
+            technologies: "Accessibility, AI Chatbot, E-commerce, Hackathon",
+            image: asset("/images/souk-platform.png"),
+            description: "Inclusive e-commerce platform integrating AI chatbot functionality with accessibility-focused navigation design, making online shopping accessible to all users.",
+            link: ""
+        }
+    ],
+    dashboards: [
+        {
+            title: "Meridian Watch Sales & Catalogue Dashboard",
+            description: "Luxury watch sales/inventory analytics (units, revenue, sell-through) plus an interactive catalogue with per-watch specs.",
+            image: asset("/images/dash1.png")
+        },
+        {
+            title: "Insurance Finance & Receivables Dashboard",
+            description: "Power BI suite for a multi-line European insurer, FY2018–FY2025: underwriting performance, receivables ageing, legacy write-off analysis across 9 markets.",
+            image: asset("/images/dash2.png")
+        },
+        {
+            title: "HR Attrition Intelligence Dashboard",
+            description: "Company-wide attrition view: who is leaving, department/role breakdown, and drivers like pay, satisfaction, tenure, and workload.",
+            image: asset("/images/dash3.png")
+        },
+        {
+            title: "Superstore Sales & Profit Dashboard",
+            description: "Store performance by region, category, and product: sales/profit sources, loss-making products, and discount impact.",
+            image: asset("/images/dash4.png")
+        },
+        {
+            title: "Netflix Customer Engagement & Churn Analytics Dashboard",
+            description: "Engagement, subscription performance, and churn trends, with retention drivers and user behavior analysis.",
+            image: asset("/images/dash5.png")
+        },
+        {
+            title: "Premier League FPL Stats Dashboard",
+            description: "Fantasy Premier League 2025-26 stats from the official API: player points, form, cost, and injury data across teams/players/arborescence pages.",
+            image: asset("/images/dash6.png")
+        }
+    ],
+    contact: {
+        email: "m.reckahwalt@gmail.com",
+        phone: "+212 674-807105",
+        location: "Casablanca, Maroc",
+        github: "https://github.com/mreckah",
+        linkedin: "https://linkedin.com/in/nabbar-oussama"
+    },
+    whatIDo: [
+        {
+            title: "DATA ENGINEER",
+            description: "Building intelligent data pipelines on Microsoft Fabric",
+            details: "Designing Medallion lakehouse architectures and PySpark pipelines. Specializing in Fabric, Apache Spark/Kafka ingestion, and DataOps automation.",
+            tools: ["Microsoft Fabric", "PySpark", "T-SQL", "Apache Spark", "Apache Kafka", "Apache NiFi", "Hadoop / HDFS", "Medallion Architecture", "Docker", "Git"]
+        },
+        {
+            title: "DATA ANALYST",
+            description: "Dashboards, real-time analytics & reporting",
+            details: "Building Power BI and Grafana dashboards, real-time intelligence pipelines with KQL and Eventstreams, turning raw data into decisions.",
+            tools: ["Power BI", "Grafana", "D3.js", "KQL", "Streamlit", "OneLake", "Real-Time Intelligence", "PostgreSQL", "MongoDB"]
+        },
+        {
+            title: "AI ENGINEER",
+            description: "LLM copilots & predictive machine learning",
+            details: "Building LLM-powered copilots with RAG, and predictive ML models for anomaly detection and forecasting.",
+            tools: ["LLaMA 3.3", "Groq API", "RAG", "ChromaDB", "FastAPI Agents", "Whisper AI", "Random Forest", "Isolation Forest", "XGBoost", "ResNet50"]
+        }
+    ],
+    skillCategories: [
+        {
+            title: "Microsoft Fabric",
+            items: ["Lakehouse", "Warehouse", "Eventhouse", "Eventstreams", "Pipelines", "Copy Jobs", "Data Activator", "KQL", "Semantic Models", "Power BI Dashboards", "Real-Time Intelligence", "OneLake"]
+        },
+        {
+            title: "Data Engineering",
+            items: ["ETL/ELT", "Medallion Architecture", "Apache Spark", "Apache Kafka", "Apache NiFi", "Hadoop / HDFS", "T-SQL"]
+        },
+        {
+            title: "AI and LLM",
+            items: ["LLaMA 3.3", "Groq API", "RAG", "ChromaDB", "Prompt Engineering", "FastAPI Agents", "Whisper AI"]
+        },
+        {
+            title: "Machine Learning",
+            items: ["Random Forest", "Isolation Forest", "XGBoost", "K-Means", "ResNet50", "Anomaly Detection", "Predictive Analytics"]
+        },
+        {
+            title: "Databases",
+            items: ["PostgreSQL", "MongoDB", "SQL", "OneLake"]
+        },
+        {
+            title: "Visualization",
+            items: ["Power BI", "Grafana", "D3.js", "Streamlit"]
+        },
+        {
+            title: "Programming",
+            items: ["Python", "T-SQL", "PySpark", "JavaScript"]
+        },
+        {
+            title: "DevOps",
+            items: ["Docker", "Git", "Power Automate", "CI/CD"]
+        }
+    ],
+    certifications: [
+        {
+            code: "AWS",
+            logo: asset("/images/aws.webp"),
+            issuer: "Amazon Web Services",
+            title: "AWS Academy Graduate - Data Engineering",
+            date: "Jan 2026"
+        },
+        {
+            code: "AWS",
+            logo: asset("/images/aws.webp"),
+            issuer: "Amazon Web Services",
+            title: "AWS Academy Graduate - Cloud Foundations",
+            date: "Jan 2026"
+        },
+        {
+            code: "CISCO",
+            logo: asset("/images/cisco.jpg"),
+            issuer: "Cisco",
+            title: "Cisco CyberOps Associate",
+            date: "Jan 2026"
+        },
+        {
+            code: "DB",
+            logo: asset("/images/databricks.png"),
+            issuer: "Databricks",
+            title: "Databricks AI Agent Fundamentals",
+            date: "May 2026"
+        },
+        {
+            code: "DB",
+            logo: asset("/images/databricks.png"),
+            issuer: "Databricks",
+            title: "Databricks Generative AI Fundamentals",
+            date: "May 2026"
+        },
+        {
+            code: "DB",
+            logo: asset("/images/databricks.png"),
+            issuer: "Databricks",
+            title: "Databricks Fundamentals",
+            date: "May 2026"
+        }
+    ]
+};
