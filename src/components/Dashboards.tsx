@@ -13,15 +13,33 @@ const Dashboards = () => {
           finance, HR analytics, and sports data. Some views require tenant access to open.
         </p>
         <div className="dashboards-grid">
-          {config.dashboards.map((dashboard, index) => (
-            <div key={index} className="dashboard-card">
-              <div className="dashboard-preview">
-                <img src={dashboard.image} alt={dashboard.title} loading="lazy" decoding="async" />
+          {config.dashboards.map((dashboard, index) => {
+            const cardContent = (
+              <>
+                <div className="dashboard-preview">
+                  <img src={dashboard.image} alt={dashboard.title} loading="lazy" decoding="async" />
+                </div>
+                <h3>{dashboard.title}</h3>
+                <p>{dashboard.description}</p>
+              </>
+            );
+            return dashboard.link ? (
+              <a
+                key={index}
+                className="dashboard-card dashboard-card-link"
+                href={dashboard.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="disable"
+              >
+                {cardContent}
+              </a>
+            ) : (
+              <div key={index} className="dashboard-card">
+                {cardContent}
               </div>
-              <h3>{dashboard.title}</h3>
-              <p>{dashboard.description}</p>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </div>

@@ -83,7 +83,7 @@ export const config = {
                 "Conversational DataOps Agent (FastAPI + LLaMA 3.3) that answers natural language questions, generates incident diagnoses, produces interactive D3.js charts, automated runbooks, failure forecasts, and PDF reports",
                 "Intelligent alerting system with AI-enriched notifications that surfaces root cause and suggested fixes automatically"
             ],
-            link: ""
+            link: "https://github.com/mreckah/DataOps-Agent"
         },
         {
             id: 2,
@@ -103,7 +103,7 @@ export const config = {
             technologies: "HDFS, Spark, PostgreSQL, Grafana, Logistics, ML",
             image: asset("/images/delivery-project.gif"),
             description: "Developed a distributed data pipeline processing millions of delivery records. Implemented a predictive model for delivery time estimation and built comprehensive dashboards for performance analysis across agents and traffic patterns.",
-            link: ""
+            link: "https://github.com/mreckah/DeliveryPipeline"
         },
         {
             id: 4,
@@ -120,32 +120,38 @@ export const config = {
         {
             title: "Meridian Watch Sales & Catalogue Dashboard",
             description: "Luxury watch sales/inventory analytics (units, revenue, sell-through) plus an interactive catalogue with per-watch specs.",
-            image: asset("/images/dash1.png")
+            image: asset("/images/dash1.png"),
+            link: "https://app.fabric.microsoft.com/groups/20889354-089d-4dcd-a1bd-fb0509157f4c/appbackends/f1fec3c3-dcb5-4651-912a-4693b31c76f8?ctid=0b9ed798-eb08-477e-a6a3-00e0c16e20c9&experience=power-bi"
         },
         {
             title: "Insurance Finance & Receivables Dashboard",
             description: "Power BI suite for a multi-line European insurer, FY2018–FY2025: underwriting performance, receivables ageing, legacy write-off analysis across 9 markets.",
-            image: asset("/images/dash2.png")
+            image: asset("/images/dash2.png"),
+            link: "https://app.fabric.microsoft.com/view?r=eyJrIjoiZmZiZDdkZWMtMmMxNS00YmVjLWFkODQtMzhlMjAwYWI5Y2FiIiwidCI6IjBiOWVkNzk4LWViMDgtNDc3ZS1hNmEzLTAwZTBjMTZlMjBjOSJ9"
         },
         {
             title: "HR Attrition Intelligence Dashboard",
             description: "Company-wide attrition view: who is leaving, department/role breakdown, and drivers like pay, satisfaction, tenure, and workload.",
-            image: asset("/images/dash3.png")
+            image: asset("/images/dash3.png"),
+            link: "https://app.fabric.microsoft.com/view?r=eyJrIjoiOGE1NDMxZWMtMzFjNy00MTk4LWJiYTgtMGZmOTExNGNhNWMxIiwidCI6IjBiOWVkNzk4LWViMDgtNDc3ZS1hNmEzLTAwZTBjMTZlMjBjOSJ9"
         },
         {
             title: "Superstore Sales & Profit Dashboard",
             description: "Store performance by region, category, and product: sales/profit sources, loss-making products, and discount impact.",
-            image: asset("/images/dash4.png")
+            image: asset("/images/dash4.png"),
+            link: "https://app.fabric.microsoft.com/view?r=eyJrIjoiODczMjMyYzQtNjQwYi00MzlkLWJiOWYtMDZkOTczMTI0NGRmIiwidCI6IjBiOWVkNzk4LWViMDgtNDc3ZS1hNmEzLTAwZTBjMTZlMjBjOSJ9"
         },
         {
             title: "Netflix Customer Engagement & Churn Analytics Dashboard",
             description: "Engagement, subscription performance, and churn trends, with retention drivers and user behavior analysis.",
-            image: asset("/images/dash5.png")
+            image: asset("/images/dash5.png"),
+            link: "https://app.fabric.microsoft.com/view?r=eyJrIjoiZmQ4YmMyNzItNTdjNS00NWU0LWEwZTctYmMzZmIyODQ4ZTQ4IiwidCI6IjBiOWVkNzk4LWViMDgtNDc3ZS1hNmEzLTAwZTBjMTZlMjBjOSJ9"
         },
         {
             title: "Premier League FPL Stats Dashboard",
             description: "Fantasy Premier League 2025-26 stats from the official API: player points, form, cost, and injury data across teams/players/arborescence pages.",
-            image: asset("/images/dash6.png")
+            image: asset("/images/dash6.png"),
+            link: "https://app.fabric.microsoft.com/view?r=eyJrIjoiODQ0OTlhMWMtZjgxZC00NzA3LTkwMTYtMWU0YWY0NzE2NGZjIiwidCI6IjBiOWVkNzk4LWViMDgtNDc3ZS1hNmEzLTAwZTBjMTZlMjBjOSJ9"
         }
     ],
     contact: {
@@ -215,42 +221,48 @@ export const config = {
             logo: asset("/images/aws.webp"),
             issuer: "Amazon Web Services",
             title: "AWS Academy Graduate - Data Engineering",
-            date: "Jan 2026"
+            date: "Jan 2026",
+            link: "https://www.credly.com/badges/2e2c6aff-9211-4872-8095-50deae9c6407/print"
         },
         {
             code: "AWS",
             logo: asset("/images/aws.webp"),
             issuer: "Amazon Web Services",
             title: "AWS Academy Graduate - Cloud Foundations",
-            date: "Jan 2026"
+            date: "Jan 2026",
+            link: "https://www.credly.com/badges/9f997453-12aa-448a-893c-0057e1b5875e"
         },
         {
             code: "CISCO",
             logo: asset("/images/cisco.jpg"),
             issuer: "Cisco",
             title: "Cisco CyberOps Associate",
-            date: "Jan 2026"
+            date: "Jan 2026",
+            link: "https://www.credly.com/badges/a9f36067-5966-42cb-b847-c4208c494190/linked_in_profile"
         },
         {
             code: "DB",
             logo: asset("/images/databricks.png"),
             issuer: "Databricks",
             title: "Databricks AI Agent Fundamentals",
-            date: "May 2026"
+            date: "May 2026",
+            link: "https://credentials.databricks.com/7d69f3b1-6159-4e7c-ab21-bd9719638316#acc.ouSFzxmP"
         },
         {
             code: "DB",
             logo: asset("/images/databricks.png"),
             issuer: "Databricks",
             title: "Databricks Generative AI Fundamentals",
-            date: "May 2026"
+            date: "May 2026",
+            link: "https://credentials.databricks.com/e170b0be-7a2c-4326-938f-bec191afd91a"
         },
         {
             code: "DB",
             logo: asset("/images/databricks.png"),
             issuer: "Databricks",
             title: "Databricks Fundamentals",
-            date: "May 2026"
+            date: "May 2026",
+            link: "https://credentials.databricks.com/45515025-3ee2-43e7-8ae3-43b8e5282f45"
         }
     ]
 };

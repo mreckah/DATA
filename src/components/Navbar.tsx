@@ -70,13 +70,6 @@ const Navbar = () => {
         <a href="/#" className="navbar-title" data-cursor="disable">
           ON
         </a>
-        <a
-          href={`mailto:${config.contact.email}`}
-          className="navbar-connect"
-          data-cursor="disable"
-        >
-          {config.contact.email}
-        </a>
         <ul>
           <li>
             <a data-href="#about" href="#about">
