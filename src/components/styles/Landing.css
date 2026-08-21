@@ -520,6 +520,11 @@ h2.landing-info-h2 {
     right: auto;
     left: 70%;
   }
+
+  .landing-info h2,
+  h2.landing-info-h2 {
+    max-width: 28vw;
+  }
 }
 
 @media screen and (min-width: 1600px) {
