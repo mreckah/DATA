@@ -121,7 +121,7 @@ export const config = {
             title: "Meridian Watch Sales & Catalogue Dashboard",
             description: "Luxury watch sales/inventory analytics (units, revenue, sell-through) plus an interactive catalogue with per-watch specs.",
             image: asset("/images/dash1.png"),
-            link: "https://app.fabric.microsoft.com/groups/20889354-089d-4dcd-a1bd-fb0509157f4c/appbackends/f1fec3c3-dcb5-4651-912a-4693b31c76f8?ctid=0b9ed798-eb08-477e-a6a3-00e0c16e20c9&experience=power-bi"
+            link: "https://fair-delta-6321ff49ab-southafricanorth.webapp.fabricapps.net/"
         },
         {
             title: "Insurance Finance & Receivables Dashboard",
