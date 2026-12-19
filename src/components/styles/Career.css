@@ -49,7 +49,7 @@
 }
 
 .career-info-detail p {
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 300;
   margin: 0;
   line-height: 20px;
@@ -61,7 +61,7 @@
 }
 
 .career-responsibilities li {
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 200;
   line-height: 19px;
   margin-bottom: 6px;
@@ -112,6 +112,21 @@
   text-transform: capitalize;
   margin: 10px 0px;
   color: var(--accentColor);
+}
+
+.career-role {
+  position: relative;
+}
+
+.career-company-logo {
+  display: block;
+  width: 62px;
+  height: 62px;
+  object-fit: contain;
+  margin-bottom: 14px;
+  padding: 7px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.92);
 }
 
 .career-timeline {

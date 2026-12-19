@@ -4,41 +4,89 @@ export const config = {
     developer: {
         name: "Oussama",
         fullName: "Oussama NABBAR",
-        title: "Data and AI Engineer",
-        description: "Data and AI Engineer with hands-on experience building intelligent data platforms on Microsoft Fabric. Specialized in pipeline architecture, Medallion lakehouse design, LLM integration, and DataOps automation. Passionate about combining data engineering with artificial intelligence to deliver systems that are observable, explainable, and self-monitoring."
+        title: "Data & Analytics Consultant",
+        description: "Data & Analytics Consultant with an engineering degree in Big Data & Cloud Computing, serving finance and insurance clients. Experienced in data quality, data pipelines, BI reporting and LLM applications with Microsoft Fabric, Oracle APEX and Power BI."
     },
     social: {
         github: "mreckah",
         email: "m.reckahwalt@gmail.com",
-        location: "Casablanca, Maroc"
+        location: "Casablanca, Morocco"
     },
     about: {
         title: "About Me",
-        description: "Data and AI Engineer with hands-on experience building intelligent data platforms on Microsoft Fabric. Specialized in pipeline architecture, Medallion lakehouse design, LLM integration, and DataOps automation. Passionate about combining data engineering with artificial intelligence to deliver systems that are observable, explainable, and self-monitoring.",
+        description: "Data & Analytics Consultant with an engineering degree in Big Data & Cloud Computing, serving finance and insurance clients. Experienced in data quality, data pipelines, BI reporting and LLM applications with Microsoft Fabric, Oracle APEX and Power BI.",
         school: "ENSET Mohammedia",
         specialization: "Big Data and Cloud Computing",
-        location: "Casablanca, Maroc",
+        educationDates: "2023 - 2026",
+        languages: ["English", "French", "Arabic"],
+        location: "Casablanca, Morocco",
         stats: [
-            { value: "3", label: "Internships" },
-            { value: "50+", label: "Projects" },
-            { value: "18", label: "Certifications" }
+            { value: "5", label: "Consulting & Engineering Roles" },
+            { value: "38", label: "Data Quality Rules" },
+            { value: "14", label: "Tables Profiled" }
         ]
     },
     experiences: [
         {
-            position: "Data and AI Engineering Intern",
+            position: "Data Quality & Financial Analytics Consultant",
+            company: "Tawuniya",
+            project: "Oracle Cloud migration",
+            period: "Jul 2026 - Dec 2026",
+            location: "Riyadh, Saudi Arabia",
+            logo: asset("/images/tawuniya.jpg"),
+            description: "Built a financial data quality console on Oracle APEX and ATP after the ERP migration to Oracle Fusion.",
+            responsibilities: [
+                "Finance dashboards for statements, aging, liabilities, write-offs and premium-to-cash",
+                "AP/AR variance analysis against the general ledger",
+                "38 data quality rules across 14 tables, with corrections pushed to Oracle Fusion",
+                "Scheduled procedures automate checks and daily profiling"
+            ],
+            technologies: ["Oracle APEX", "Oracle ATP", "Oracle Fusion", "PL/SQL", "Financial Analytics", "Data Quality"]
+        },
+        {
+            position: "Data & Analytics Consultant",
+            company: "CDG Capital",
+            project: "",
+            period: "May 2026 - Jul 2026",
+            location: "Casablanca, Morocco",
+            logo: asset("/images/cdg-capital.png"),
+            description: "Prepared and modeled data in SQL and built interactive Power BI dashboards.",
+            responsibilities: [
+                "Modeled business data for reporting",
+                "Created DAX measures and KPI calculations"
+            ],
+            technologies: ["SQL", "Power BI", "DAX", "Data Modeling", "KPI Reporting"]
+        },
+        {
+            position: "Data & Analytics Consultant",
+            company: "ACAPS",
+            project: "",
+            period: "Mar 2026 - Apr 2026",
+            location: "Rabat, Morocco",
+            logo: asset("/images/acaps.png"),
+            description: "Built a Python data mapper for MongoDB databases.",
+            responsibilities: [
+                "Automatically discovered schemas and collections",
+                "Identified fields and relationships",
+                "Generated data cartography for each database"
+            ],
+            technologies: ["Python", "MongoDB", "Data Discovery", "Data Cartography", "Schema Mapping"]
+        },
+        {
+            position: "Data & AI Engineer Intern",
             company: "SBI Africa Group",
             project: "Smart DataOps Copilot PFE",
-            period: "Feb 2026 - July 2026",
-            location: "Casablanca, On-site",
-            description: "Designed and implemented Smart DataOps Copilot, an AI-powered monitoring system for Microsoft Fabric data pipelines.",
+            period: "Feb 2026 - May 2026",
+            location: "Casablanca, Morocco",
+            logo: asset("/images/SBI.webp"),
+            description: "Built Smart DataOps Copilot to automate end-to-end Microsoft Fabric monitoring.",
             responsibilities: [
-                "Medallion architecture Bronze/Silver/Gold on OneLake Lakehouse via Fabric REST API and PySpark",
-                "9 Power BI dashboards covering pipelines, notebooks, storage, capacity, datasets, workspace inventory, dataset freshness",
-                "AI Copilot: FastAPI + Groq LLaMA 3.3 70B + ChromaDB RAG + D3.js visualizations + runbook generation + 3-day failure forecasting",
-                "Alerting system: HTML emails + Teams notifications via Power Automate + Teams Bot integration"
+                "Collected execution logs into Bronze, Silver and Gold Lakehouse layers",
+                "Built a star-schema Warehouse and DAX semantic model for 9 Power BI pages",
+                "Configured Teams and email alerts with Data Activator and Power Automate",
+                "Built an LLM agent for SQL generation, RAG, root-cause analysis, forecasting and runbooks"
             ],
-            technologies: ["Microsoft Fabric", "PySpark", "FastAPI", "LLaMA 3.3", "ChromaDB", "Power BI", "D3.js", "Power Automate", "T-SQL"]
+            technologies: ["Microsoft Fabric", "PySpark", "FastAPI", "LLM", "RAG", "ChromaDB", "Power BI", "DAX", "Data Activator", "Power Automate"]
         },
         {
             position: "Data Engineering Intern",
@@ -46,6 +94,7 @@ export const config = {
             project: "",
             period: "Jul 2025 - Sep 2025",
             location: "Casablanca, On-site",
+            logo: asset("/images/awb.webp"),
             description: "Built a complete data pipeline from NiFi to HDFS to Spark to PostgreSQL to Grafana to centralize sales data.",
             responsibilities: [
                 "Built complete data pipeline NiFi to HDFS to Spark to PostgreSQL to Grafana to centralize sales data",
@@ -60,6 +109,7 @@ export const config = {
             project: "",
             period: "Jul 2024 - Aug 2024",
             location: "Ben Guerir, Hybrid",
+            logo: asset("/images/atlas-cloud.png"),
             description: "Designed an anomaly detection system for Fortigate network security logs.",
             responsibilities: [
                 "Designed anomaly detection system for Fortigate network security logs",
@@ -163,10 +213,10 @@ export const config = {
     },
     whatIDo: [
         {
-            title: "DATA ENGINEER",
-            description: "Building intelligent data pipelines on Microsoft Fabric",
-            details: "Designing Medallion lakehouse architectures and PySpark pipelines. Specializing in Fabric, Apache Spark/Kafka ingestion, and DataOps automation.",
-            tools: ["Microsoft Fabric", "PySpark", "T-SQL", "Apache Spark", "Apache Kafka", "Apache NiFi", "Hadoop / HDFS", "Medallion Architecture", "Docker", "Git"]
+            title: "DATA CONSULTANT",
+            description: "Data quality, reconciliation & financial analytics",
+            details: "Delivering post-migration data quality, ledger reconciliation, data profiling and financial reporting for enterprise clients.",
+            tools: ["Oracle APEX", "Oracle ATP", "Oracle Fusion", "PL/SQL", "SQL", "Data Quality", "Data Profiling", "Ledger Reconciliation"]
         },
         {
             title: "DATA ANALYST",
@@ -183,12 +233,20 @@ export const config = {
     ],
     skillCategories: [
         {
+            title: "Cloud & Data Platforms",
+            items: ["Microsoft Fabric", "Lakehouse", "Warehouse", "Oracle APEX", "Oracle ATP", "Oracle Fusion", "OneLake"]
+        },
+        {
             title: "Microsoft Fabric",
             items: ["Lakehouse", "Warehouse", "Eventhouse", "Eventstreams", "Pipelines", "Copy Jobs", "Data Activator", "KQL", "Semantic Models", "Power BI Dashboards", "Real-Time Intelligence", "OneLake"]
         },
         {
             title: "Data Engineering",
-            items: ["ETL/ELT", "Medallion Architecture", "Apache Spark", "Apache Kafka", "Apache NiFi", "Hadoop / HDFS", "T-SQL"]
+            items: ["ETL/ELT", "Medallion Architecture", "Apache Spark", "Apache Kafka", "Apache NiFi", "Hadoop / HDFS", "T-SQL", "PL/SQL"]
+        },
+        {
+            title: "Data Quality",
+            items: ["Great Expectations", "Quality Rule Engines", "Data Profiling", "Data Cleansing", "Ledger Reconciliation"]
         },
         {
             title: "AI and LLM",

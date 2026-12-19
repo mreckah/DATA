@@ -19,6 +19,10 @@ const About = () => {
             <p>{config.about.specialization}</p>
           </div>
           <div>
+            <span>Education</span>
+            <p>{config.about.educationDates}</p>
+          </div>
+          <div>
             <span>Location</span>
             <p>{config.about.location}</p>
           </div>

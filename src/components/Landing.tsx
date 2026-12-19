@@ -32,7 +32,7 @@ const Landing = ({ children }: PropsWithChildren) => {
           </div>
           <div className="mobile-photo">
             <img
-              src={asset("images/placeholder.webp")}
+              src={asset("images/mypicnbg.png")}
               alt={config.developer.fullName}
               loading="eager"
               fetchPriority="high"

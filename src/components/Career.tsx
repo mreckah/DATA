@@ -25,6 +25,9 @@ const Career = () => {
             <div key={index} className="career-info-box">
               <div className="career-info-in">
                 <div className="career-role">
+                  {"logo" in exp && exp.logo && (
+                    <img className="career-company-logo" src={exp.logo} alt={exp.company} loading="lazy" />
+                  )}
                   <h4>{exp.position}</h4>
                   <h5>{exp.company}{exp.project && ` — ${exp.project}`}</h5>
                 </div>

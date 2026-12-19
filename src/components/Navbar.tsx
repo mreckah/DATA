@@ -4,6 +4,7 @@ import HoverLinks from "./HoverLinks";
 import { gsap } from "gsap";
 import Lenis from "lenis";
 import "./styles/Navbar.css";
+import { asset } from "../utils/asset";
 
 gsap.registerPlugin(ScrollTrigger);
 export let lenis: Lenis | null = null;
@@ -66,8 +67,8 @@ const Navbar = () => {
   return (
     <>
       <div className="header">
-        <a href="/#" className="navbar-title" data-cursor="disable">
-          ON
+        <a href="/#" className="navbar-title" data-cursor="disable" aria-label="Oussama NABBAR portfolio">
+          <img src={asset("images/oussama-profile.png")} alt="" />
         </a>
         <ul>
           <li>
